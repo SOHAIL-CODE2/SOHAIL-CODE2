@@ -2,13 +2,13 @@
 <h3 align="center">A passionate Software engineering student from India</h3>
 
 
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9d21233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
+<img width="1584" height="396" alt="Green and Black Modern Software Developer LinkedIn Banner" src="https://github.com/user-attachments/assets/cc870939-fcc0-48ce-a97e-4c7954980697" />
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sohail-code2&label=Profile%20views&color=0e75b6&style=flat" alt="sohail-code2" /> </p>
 
-- 🌱 I’m currently learning **C , C++,**
+- 🌱 I’m currently learning ** C , C++, Python**
 
-- 📫 How to reach me **MDSOHAILMGR811201@GMAIL.COM**
+- 📫 How to reach me **mdsohailmgr2005@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
