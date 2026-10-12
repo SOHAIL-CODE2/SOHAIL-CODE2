@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm MD SOHAIL</h1>
-<h3 align="center">A passionate Software engineering student from India</h3>
+<h3 align="center">A Passionate Software Engineering Student from India</h3>
 
 
 <img width="1584" height="396" alt="Green and Black Modern Software Developer LinkedIn Banner" src="https://github.com/user-attachments/assets/cc870939-fcc0-48ce-a97e-4c7954980697" />
